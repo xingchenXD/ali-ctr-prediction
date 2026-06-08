@@ -13,6 +13,7 @@ data/raw/
 
 # Large processed data, later we can adjust
 data/processed/
+data/features/
 
 # OS files
 .DS_Store
